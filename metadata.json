@@ -1,0 +1,6 @@
+{
+  "name": "Personal Fitness Planner",
+  "description": "A calm, beginner-friendly weekly workout planner, exercise library, workout log, and progress tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
